@@ -1,16 +1,17 @@
-# Hi 👋, I'm Vaibhav Maurya  
-**Passionate Developer | Problem Solver**
+# Hi 👋, I'm Vaibhav Maurya
+
+**Aspiring Data Scientist | Developer | Problem Solver**
 
 
 
-## 👨‍💻 About Me  
-- 🌱 Currently learning **advanced C++ concepts**  
-- 👥 Looking to collaborate on **open-source C++ projects**  
-- 🤝 Seeking help with **C++ best practices**  
-- 💬 Ask me about **C++, Python, HTML, CSS**  
-- ⚡ Fun Fact: I love solving puzzles and strategy games  
+## 👨‍💻 About Me
+
+- 🌱 Currently learning **Python, SQL, Data Analytics & Machine Learning**
+- 👥 Looking to collaborate on **Data Science, AI & Open-Source projects**
+- 🤝 Exploring **Machine Learning, Data Analysis & AI**
+- 💬 Ask me about **C++, Python, HTML, CSS, SQL & Power BI**
+- ⚡ Fun Fact: I love solving puzzles and strategy games
 - 📫 Reach me at: **[Mail](mauryavaibhav2007@gmail.com)**
-
 
 
 ## 🛠️ Skills  
